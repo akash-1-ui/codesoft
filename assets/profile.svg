@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 720 840" role="img" aria-labelledby="title desc">
+  <title id="title">Profile illustration</title>
+  <desc id="desc">A polished profile illustration for Bandela Akash's portfolio.</desc>
+  <rect width="720" height="840" fill="#f7efe5"/>
+  <circle cx="108" cy="132" r="74" fill="#e1b382" opacity=".35"/>
+  <circle cx="618" cy="216" r="96" fill="#5bb6a6" opacity=".22"/>
+  <circle cx="574" cy="716" r="128" fill="#f5c56b" opacity=".32"/>
+  <path d="M128 808c31-173 123-272 232-272 110 0 203 99 232 272H128z" fill="#173f52"/>
+  <path d="M248 534c0 68 51 122 114 122s114-54 114-122v-44H248v44z" fill="#b87952"/>
+  <path d="M206 346c0-104 69-190 154-190s154 86 154 190c0 116-68 210-154 210s-154-94-154-210z" fill="#c98a62"/>
+  <path d="M184 334c8-122 81-216 180-216 90 0 168 70 179 184-56-12-118-43-158-91-38 60-106 106-201 123z" fill="#172b3a"/>
+  <circle cx="285" cy="356" r="13" fill="#172b3a"/>
+  <circle cx="430" cy="356" r="13" fill="#172b3a"/>
+  <path d="M322 442c27 24 51 24 78 0" fill="none" stroke="#7a4632" stroke-width="14" stroke-linecap="round"/>
+  <path d="M238 336c-39 0-58 30-51 65 7 33 35 55 68 48" fill="#c98a62"/>
+  <path d="M482 336c39 0 58 30 51 65-7 33-35 55-68 48" fill="#c98a62"/>
+  <path d="M220 808c18-112 72-184 140-184 69 0 122 72 140 184H220z" fill="#2f8f83"/>
+  <path d="M276 632l84 98 84-98c54 34 96 93 119 176H157c23-83 65-142 119-176z" fill="#255468"/>
+</svg>
